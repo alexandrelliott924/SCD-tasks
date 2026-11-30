@@ -1,0 +1,11 @@
+-- Level 5: dw.fact_sales + load src.orders_batch1 (November)
+-- Grain: one row per order.
+-- Required columns:
+--   order_id     the order number from the source (a "degenerate dimension")
+--   date_key     -> dw.dim_date
+--   customer_sk  -> dw.dim_customer: the version valid on the order date
+--   item_sk      -> dw.dim_menu_item
+--   quantity
+--   unit_price   the price actually charged
+--   revenue      quantity x unit_price
+

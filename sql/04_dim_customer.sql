@@ -1,0 +1,12 @@
+-- Level 4: dw.dim_customer (SCD Type 2 structure + initial load)
+-- Load src.customers_2026_11_01, every version valid from 2026-11-01.
+-- Required columns:
+--   customer_sk   surrogate key, one per VERSION
+--   customer_id   natural key (repeats across versions)
+--   name          Type 1 attribute (overwrite)
+--   ward          Type 2 attribute (keep history)
+--   loyalty_tier  Type 2 attribute (keep history)
+--   valid_from    DATE, inclusive
+--   valid_to      DATE, exclusive; '9999-12-31' for the current version
+--   is_current    BOOLEAN
+

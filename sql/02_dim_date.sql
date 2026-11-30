@@ -1,0 +1,13 @@
+-- Level 2: dw.dim_date
+-- One row per day from 2026-11-01 to 2026-12-31.
+-- Required columns (names must match exactly):
+--   date_key     INT, primary key, like 20261101
+--   full_date    DATE
+--   day_of_week  INT, ISO numbering: 1 = Monday ... 7 = Sunday
+--   day_name     TEXT, like 'Saturday'
+--   month        INT
+--   year         INT
+--   is_weekend   BOOLEAN
+--
+-- Write your SQL below. Make it safe to run twice.
+
