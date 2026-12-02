@@ -11,6 +11,7 @@ services:
     volumes:
       - warehouse_data:/var/lib/postgresql/data
       - ./init:/docker-entrypoint-initdb.d:ro   # loads the source data on first start
+      - ./sql:/sql:ro                           #SQL files
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U warehouse -d warehouse"]
       interval: 5s
